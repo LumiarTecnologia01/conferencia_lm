@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+data/*.db
+data/arquivos/
+data/backup_*.db
+.pytest_cache/
+.railway/

@@ -1,0 +1,33 @@
+[theme]
+base = "light"
+# Laranja da marca (#E0881F) levemente aprofundado para manter contraste do texto branco nos botões
+primaryColor = "#D4760F"
+backgroundColor = "#FAF8F5"
+secondaryBackgroundColor = "#F3EEE7"
+textColor = "#292929"
+linkColor = "#B85F08"
+borderColor = "#E6DED3"
+dataframeBorderColor = "#EEE7DD"
+dataframeHeaderBackgroundColor = "#FBF1E3"
+dataframeHeaderTextColor = "#292929"
+baseRadius = "0.6rem"
+buttonRadius = "0.55rem"
+font = "sans-serif"
+headingFontWeights = [700, 700, 650, 600, 600, 600]
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F1EA"
+borderColor = "#EDE5DA"
+
+[server]
+headless = true
+port = 8501
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
